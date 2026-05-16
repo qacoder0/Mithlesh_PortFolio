@@ -1,0 +1,15 @@
+.siteFooter {
+  border-top: 1px solid var(--border);
+  padding: 2rem 1rem;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--text-soft);
+}
+
+html.dark .siteFooter {
+  border-color: var(--border);
+}
+
+.siteFooter p {
+  margin: 0;
+}

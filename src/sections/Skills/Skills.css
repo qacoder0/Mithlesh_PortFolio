@@ -1,0 +1,136 @@
+.skills_heading {
+  margin: 0 0 2rem;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--text-soft);
+}
+
+@media (min-width: 1024px) {
+  .skills_heading {
+    text-align: left;
+  }
+}
+
+.skills_grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .skills_grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.skills_card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.15s ease;
+}
+
+.skills_card:hover {
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+html.dark .skills_card {
+  border-color: var(--border);
+  background: var(--surface-muted);
+}
+
+.skills_cardBody {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .skills_cardBody {
+    padding: 1.5rem;
+  }
+}
+
+.skills_cardIcon {
+  display: flex;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-bottom: 1rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: var(--surface-muted);
+  color: var(--color-accent);
+}
+
+html.dark .skills_cardIcon {
+  background: #1e293b;
+}
+
+.skills_cardIconSvg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.skills_cardTitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+html.dark .skills_cardTitle {
+  color: #fff;
+}
+
+.skills_tagList {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skills_tag {
+  padding: 0.125rem 0.5rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+html.dark .skills_tag {
+  border-color: var(--border);
+  background: rgba(30, 41, 59, 0.85);
+  color: #cbd5e1;
+}
+
+.skills_bar {
+  height: 4px;
+  width: 100%;
+}
+
+.skills_bar_green {
+  background: linear-gradient(to right, #22c55e, #059669);
+}
+
+.skills_bar_blue {
+  background: linear-gradient(to right, #3b82f6, #2563eb);
+}
+
+.skills_bar_purple {
+  background: linear-gradient(to right, #8b5cf6, #7c3aed);
+}
+
+.skills_bar_orange {
+  background: linear-gradient(to right, #f97316, #d97706);
+}

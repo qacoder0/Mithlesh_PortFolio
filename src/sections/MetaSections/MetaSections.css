@@ -1,0 +1,31 @@
+.metaSections {
+  border-top: 1px solid var(--border);
+  background: var(--surface-muted);
+  padding: 3.5rem 0;
+}
+
+html.dark .metaSections {
+  border-color: var(--border);
+  background: rgba(17, 24, 39, 0.35);
+}
+
+.metaSections_inner {
+  max-width: var(--max-container);
+  margin: 0 auto;
+  display: grid;
+  gap: 1.5rem;
+  padding: 0 1rem;
+}
+
+@media (min-width: 640px) {
+  .metaSections_inner {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 0 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .metaSections_inner {
+    padding: 0 2rem;
+  }
+}

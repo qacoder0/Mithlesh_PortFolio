@@ -1,0 +1,46 @@
+.resume_card {
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 1.5rem;
+}
+
+html.dark .resume_card {
+  border-color: var(--border);
+  background: var(--surface-muted);
+}
+
+.resume_icon {
+  width: 2rem;
+  height: 2rem;
+  color: var(--color-accent);
+}
+
+.resume_title {
+  margin: 0.75rem 0 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+html.dark .resume_title {
+  color: #fff;
+}
+
+.resume_text {
+  margin: 0.5rem 0 0;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.resume_code {
+  padding: 0.125rem 0.25rem;
+  border-radius: var(--radius-sm);
+  background: var(--surface-muted);
+  font-family: ui-monospace, monospace;
+  font-size: 0.8125rem;
+}
+
+html.dark .resume_code {
+  background: #1e293b;
+}

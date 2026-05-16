@@ -1,0 +1,88 @@
+.about {
+  min-width: 0;
+}
+
+.about_card {
+  position: sticky;
+  top: 6rem;
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-card);
+}
+
+@media (min-width: 640px) {
+  .about_card {
+    padding: 2rem;
+  }
+}
+
+html.dark .about_card {
+  border-color: var(--border);
+  background: var(--surface-muted);
+}
+
+.about_header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.about_iconWrap {
+  display: flex;
+  width: 3rem;
+  height: 3rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-xl);
+  background: rgba(139, 92, 246, 0.15);
+  color: var(--color-accent-purple);
+}
+
+.about_icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.about_title {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--text);
+}
+
+html.dark .about_title {
+  color: #f1f5f9;
+}
+
+.about_body {
+  font-size: 0.875rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
+.about_body p {
+  margin: 0 0 1rem;
+}
+
+.about_body p:last-child {
+  margin-bottom: 0;
+}
+
+.about_more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  transition: gap 0.2s ease;
+}
+
+.about_more:hover {
+  gap: 0.75rem;
+}

@@ -1,0 +1,31 @@
+.projectsExperience {
+  padding: 3rem 0;
+}
+
+@media (min-width: 640px) {
+  .projectsExperience {
+    padding: 3.5rem 0;
+  }
+}
+
+.projectsExperience_inner {
+  max-width: var(--max-container);
+  margin: 0 auto;
+  display: grid;
+  gap: 1.5rem;
+  padding: 0 1rem;
+}
+
+@media (min-width: 640px) {
+  .projectsExperience_inner {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    padding: 0 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .projectsExperience_inner {
+    padding: 0 2rem;
+  }
+}
